@@ -16,7 +16,7 @@ Andrea Velez
 Daniel Castillero
 
 - placeholder
-- [hola](https://github.com/veawenn)
+- [DaniCasti42](https://github.com/DaniCasti42)
 
 Pol Cuenca
 
