@@ -5,7 +5,7 @@
 
 ## Game Description
 
-Bomberman is a puzzle, maze, strategy game developed and published by [Huson Soft](https://en.wikipedia.org/wiki/Hudson_Soft) in 1983 for computers. A version for the NES/Famicom was released later in 1985.
+Bomberman is an action maze game developed and published by [Huson Soft](https://en.wikipedia.org/wiki/Hudson_Soft) in 1983 the PC-88 and MSX. The player controls a robot trapped in an underground labyrinth, placing bombs to destroy obstacles and enemies while searching for the exit in each level. Its simple yet addictive mechanics laid the foundation for the iconic series that would later expand to consoles like the NES and Super Nintendo.
 
 ## Team Members
 Andrea Velez
