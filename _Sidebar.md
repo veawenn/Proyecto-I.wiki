@@ -1,0 +1,6 @@
+* [Home](https://github.com/veawenn/Proyecto-I/wiki)
+* [General Analysis](https://github.com/Lexpanpo/test_repo/wiki/General-Analysis)
+* [Design](https://github.com/Lexpanpo/test_repo/wiki/Design)
+* [UI](https://github.com/Lexpanpo/test_repo/wiki/UI)
+* [Audio](https://github.com/Lexpanpo/test_repo/wiki/Audio)
+* [Art](https://github.com/Lexpanpo/test_repo/wiki/Art)
