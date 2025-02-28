@@ -1,5 +1,5 @@
 # Page Content
-1. Genre
+1. 
 2. Similar Games
 3. Technical Profile
 4. History of the Game
