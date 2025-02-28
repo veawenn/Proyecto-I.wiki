@@ -22,5 +22,5 @@ In the following link you can find the folder with all the sound effects and mus
 * [Placing Bomb](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Audio/SFX/Bomberman%20SFX%20(3).wav)
 * [Exploding Bomb](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Audio/SFX/Bomberman%20II%20SFX%20(19).wav)
 * [Power-Up](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Audio/SFX/Bomberman%20SFX%20(4).wav)
-[.](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Audio/SFX/Bomberman%20SFX%20(5).wav)
+* [.](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Audio/SFX/Bomberman%20SFX%20(5).wav)
 * [Defeat all enemies](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Audio/SFX/Bomberman%20SFX%20(6).wav)
