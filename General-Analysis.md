@@ -10,6 +10,8 @@ Bomberman is a puzzle, maze and strategy game. Puzzle games focus on solving cha
 ![](https://spaces.filmstories.co.uk/uploads/2023/05/hudson-soft-main-3.jpg)
 
 # Similar Games
+Gauntlet (1985)
+DynaBlaster (1991)
 
 # Technical Profile
 
