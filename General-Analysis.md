@@ -11,3 +11,7 @@ Bomberman is a puzzle, maze and strategy game. Puzzle games focus on solving cha
 
 # Similar Games
 
+# Technical Profile
+
+# History of the Game
+
