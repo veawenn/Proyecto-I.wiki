@@ -1,5 +1,5 @@
 # Page Content
-1. 
+1. [Genre](https://github.com/veawenn/Proyecto-I/wiki/General-Analysis#genre)
 2. Similar Games
 3. Technical Profile
 4. History of the Game
