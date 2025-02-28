@@ -1,7 +1,7 @@
 # Page Content
 1. [Genre](https://github.com/veawenn/Proyecto-I/wiki/General-Analysis#genre)
 2. [Similar Games](https://github.com/veawenn/Proyecto-I/wiki/General-Analysis#similar-games)
-3. Technical Profile
+3. [Technical Profile](https://github.com/veawenn/Proyecto-I/wiki/General-Analysis#technical-profile)
 4. History of the Game
 
 # Genre 
