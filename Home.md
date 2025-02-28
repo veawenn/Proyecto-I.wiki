@@ -27,8 +27,8 @@ Pol Cuenca
 
 ## Index
 
-- [General Analysis](https://github.com/Lexpanpo/test_repo/wiki/General-Analysis)
-- [Design](https://github.com/Lexpanpo/test_repo/wiki/Design)
-- [UI](https://github.com/Lexpanpo/test_repo/wiki/UI)
-- [Audio](https://github.com/Lexpanpo/test_repo/wiki/Audio)
-- [Art](https://github.com/Lexpanpo/test_repo/wiki/Art)
+1. [General Analysis](https://github.com/Lexpanpo/test_repo/wiki/General-Analysis)
+2. [Design](https://github.com/Lexpanpo/test_repo/wiki/Design)
+3. [UI](https://github.com/Lexpanpo/test_repo/wiki/UI)
+4. [Audio](https://github.com/Lexpanpo/test_repo/wiki/Audio)
+5. [Art](https://github.com/Lexpanpo/test_repo/wiki/Art)
