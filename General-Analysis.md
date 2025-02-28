@@ -1,1 +1,8 @@
-ss
+# Page Content
+1. Genre
+2. Similar Games
+3. Technical Profile
+4. History of the Game
+
+# Genre 
+Bomberman is a puzzle, maze and strategy game. Puzzle games focus on solving challenges that require logic, pattern recognition, and problem-solving, often through manipulating objects or understanding rules. Maze games, a subset of puzzles, involve navigating through labyrinths to reach a goal, often featuring obstacles or enemies, and strategy games emphasize long-term planning, resource management, and tactical decision-making where players control units or territories. These genres sometimes blend and combine puzzle-solving, navigation, and strategic thinking.
