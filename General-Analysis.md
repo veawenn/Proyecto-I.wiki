@@ -9,12 +9,14 @@ Bomberman is a puzzle, maze and strategy game. Puzzle games focus on solving cha
 ![](https://spaces.filmstories.co.uk/uploads/2023/05/hudson-soft-main-3.jpg)
 
 # Similar Games
-* [Gauntlet (1985)](https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)) is a classic top-down arcade dungeon crawler developed by Atari Games, famous for its four-player cooperative gameplay and relentless enemy swarms. Players choose from four characters, each with unique strengths in melee, magic, or speed. The game features maze-like levels filled with monsters, treasure, food for health, and keys to unlock doors, while enemies continuously spawn from generators that must be destroyed.
+* [Pengo (1982)](https://sega.fandom.com/wiki/Pengo_(game)) is an arcade puzzle-action game developed by Sega, where players control a penguin named Pengo, navigating a maze of ice blocks to crush enemies called Sno-Bees. The main gameplay involves pushing ice blocks into enemies or trapping them to eliminate them while avoiding getting caught. The game features power-ups, such as diamonds that freeze the Sno-Bees temporarily, and each level becomes progressively harder with faster enemies.
 
+![Pengo (1982)](https://upload.wikimedia.org/wikipedia/en/5/56/ARC_Pengo_%28Act_2%29.png)
+
+* [Gauntlet (1985)](https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)) is a classic top-down arcade dungeon crawler developed by Atari Games, famous for its four-player cooperative gameplay and relentless enemy swarms. Players choose from four characters, each with unique strengths in melee, magic, or speed. The game features maze-like levels filled with monsters, treasure, food for health, and keys to unlock doors, while enemies continuously spawn from generators that must be destroyed.
 
 ![Gauntlet (1985)](https://upload.wikimedia.org/wikipedia/en/2/2e/ARC_Gauntlet.png)
 
-DynaBlaster (1991)
 
 # History of the Game
 
