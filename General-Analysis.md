@@ -12,7 +12,7 @@ Bomberman is a puzzle, maze and strategy game. Puzzle games focus on solving cha
 * [Gauntlet (1985)](https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)) is a classic top-down arcade dungeon crawler developed by Atari Games, famous for its four-player cooperative gameplay and relentless enemy swarms. Players choose from four characters, each with unique strengths in melee, magic, or speed. The game features maze-like levels filled with monsters, treasure, food for health, and keys to unlock doors, while enemies continuously spawn from generators that must be destroyed.
 
 
-![Gauntlet (1985)](https://en.wikipedia.org/wiki/File:ARC_Gauntlet.png)
+![Gauntlet (1985)](https://upload.wikimedia.org/wikipedia/en/2/2e/ARC_Gauntlet.png)
 
 DynaBlaster (1991)
 
