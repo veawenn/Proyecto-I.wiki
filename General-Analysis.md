@@ -13,6 +13,10 @@ Bomberman is a puzzle, maze and strategy game. Puzzle games focus on solving cha
 
 ![Pengo (1982)](https://upload.wikimedia.org/wikipedia/en/5/56/ARC_Pengo_%28Act_2%29.png)
 
+* [Pac-Man (1980)](https://pacman.fandom.com/wiki/Pac-Man_(game)) is a groundbreaking arcade game developed by Namco and designed by Toru Iwatani. It became one of the most iconic video games of all time, featuring a simple but highly addictive gameplay mechanic. Players control Pac-Man, a yellow, circular character, who must navigate a maze, eating all the pellets while avoiding four colorful ghosts—Blinky, Pinky, Inky, and Clyde. As Pac-Man eats larger power pellets, he temporarily gains the ability to eat the ghosts, turning them blue and vulnerable. 
+
+![Pac-Man (1980)](https://upload.wikimedia.org/wikipedia/en/5/59/Pac-man.png)
+
 * [Gauntlet (1985)](https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)) is a classic top-down arcade dungeon crawler developed by Atari Games, famous for its four-player cooperative gameplay and relentless enemy swarms. Players choose from four characters, each with unique strengths in melee, magic, or speed. The game features maze-like levels filled with monsters, treasure, food for health, and keys to unlock doors, while enemies continuously spawn from generators that must be destroyed.
 
 ![Gauntlet (1985)](https://upload.wikimedia.org/wikipedia/en/2/2e/ARC_Gauntlet.png)
