@@ -24,9 +24,7 @@ Bomberman is a puzzle, maze and strategy game. Puzzle games focus on solving cha
 
 # History of the Game
 
-The Bomberman NES game, released in 1985 by Hudson Soft, brought the popular arcade game to home consoles. It was the first Bomberman game on the NES, following the original arcade version from 1983. The game’s core mechanic revolves around navigating a maze and strategically placing bombs to destroy obstacles and enemies. Players must avoid getting caught in their own explosions while clearing levels.
-
-
+[Bomberman](https://bomberman.fandom.com/wiki/Bomberman_(NES)) NES game, released in 1985 by [Hudson Soft](https://www.hudsonentertainment.com), brought the popular arcade game to home consoles. It was the first Bomberman game on the NES, following the original arcade version from 1983. The game’s core mechanic revolves around navigating a maze and strategically placing bombs to destroy obstacles and enemies. Players must avoid getting caught in their own explosions while clearing levels.
 
 The NES version introduced single-player and multiplayer modes, allowing two players to cooperate or compete. The game also featured power-ups like increased bomb range, speed, and bomb capacity. Strategic gameplay and timing were key to progressing through levels and defeating increasingly difficult enemies.
 
