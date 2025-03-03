@@ -4,4 +4,4 @@
 * [Sprite sheet of all the UI elements](https://github.com/veawenn/Proyecto-I/wiki/UI#Sprite-sheet-of-all-the-UI-elements)
 
 # Workflow of menus
-Bomberman is a game that doesn't have menus
+Bomberman is a game that doesn't have menus in general. It have a menu on the beggining to select start playing, continue and a counter that tracks your best score. 
