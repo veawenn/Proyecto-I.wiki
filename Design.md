@@ -62,7 +62,9 @@ The maze is filled with various room objects that affect gameplay. Destructible 
 Power-ups are scattered throughout the levels, helping Bomberman survive and progress. A door appears randomly while destroying blocks allowing the player to advance to the next stage. 
 
 ## Score 
+
 ## Power-Ups
+
 
 # Controls
 
