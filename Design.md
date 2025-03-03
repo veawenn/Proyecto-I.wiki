@@ -27,6 +27,9 @@
  
 
 # Narrative Structure
+Bomberman (NES) follows a straightforward narrative where the titular hero, Bomberman, is trapped in a maze-like world filled with evil enemies. His goal is to clear each level by strategically placing bombs to defeat enemies while avoiding their attacks. As Bomberman progresses, the mazes become more complex, and the enemies more challenging. Along the way, Bomberman collects power-ups to improve his abilities, such as increasing bomb capacity and blast radius. Each world culminates in a boss fight, and after defeating the boss, Bomberman advances to the next level. 
+
+The game's narrative is simple and action-driven, focusing on maze-solving, enemy defeat, and survival, with the cycle continuing until the final challenge is met.
 
 # Analysis of each Level
 ## Stage 1
