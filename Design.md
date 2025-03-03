@@ -48,8 +48,9 @@ The difficulty increases progressively with each level. Early levels feature sim
 ## Character Movement
 The player moves Bomberman by using the directional controls to navigate the grid-based maze, allowing movement up, down, left, or right, one square at a time. To avoid enemy attacks, players need to carefully time their movements, staying out of the enemies' paths and quickly moving to safe areas after placing bombs. Bomberman attacks by placing bombs on the ground, which explode after a short delay, destroying enemies and obstacles in their blast radius. The key to avoiding attacks and successfully using bombs is strategic movement and careful planning to ensure safe positioning while maximizing the impact of each bomb.
 ## Enemy Movement
-
+Enemies move randomly roaming within the maze. To avoid their attacks, players must anticipate their movements and carefully navigate the maze to stay out of their way. Enemies can harm Bomberman by touching him, so it’s crucial to time movements to avoid collisions. To defeat enemies, Bomberman uses bombs, strategically placing them in the enemies' paths or near their locations to trigger explosions that destroy them.
 ## Room Objects
+
 ## Score 
 ## Power-Ups
 
