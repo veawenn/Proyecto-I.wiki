@@ -40,6 +40,7 @@ The game's narrative is simple and action-driven, focusing on maze-solving, enem
 # Gameplay
 The goal of the game is to clear each maze by defeating enemies with bombs. Bomberman’s primary weapon is bombs, which explode in four directions after a short delay. As the game progresses, Bomberman collects power-ups that increase his bomb strength, blast radius, speed, and the number of bombs he can place. Power-ups also include shields to protect from blasts and remote detonators for bomb control. The player must navigate the maze, avoid enemy attacks, and destroy blocks to reveal items and progress to the next level.
 ## Bonus Stages
+Bonus stages appear after certain levels, where the player can earn extra points and power-ups. These stages typically involve defeating a set number of enemies within a time limit. The goal is to clear the stage quickly without losing lives, collecting as many items as possible. Bonus stages add variety and reward the player with useful upgrades.
 
 # Mechanics
 ## Difficulty
