@@ -14,7 +14,7 @@
 * [Mechanics](https://github.com/veawenn/Proyecto-I/wiki/Design#mechanics)
   > [Difficulty](https://github.com/veawenn/Proyecto-I/wiki/Design#difficulty)
 
-  > [Player Movement](https://github.com/veawenn/Proyecto-I/wiki/Design#player-movement)
+  > [Character Movement](https://github.com/veawenn/Proyecto-I/wiki/Design#player-movement)
 
   > [Enemy Movement](https://github.com/veawenn/Proyecto-I/wiki/Design#enemy-movement)
 
@@ -44,8 +44,11 @@ Bonus stages appear after certain levels, where the player can earn extra points
 
 # Mechanics
 ## Difficulty
-## Player Movement
+The difficulty increases progressively with each level. Early levels feature simple mazes and fewer enemies, allowing players to learn the controls and mechanics. As players advance, the mazes become more complex, with more obstacles and a higher number of enemies that are faster and smarter. The placement of destructible blocks also becomes trickier, and more power-ups are required to handle tougher enemies.
+## Character Movement
+The player moves Bomberman by using the directional controls to navigate the grid-based maze, allowing movement up, down, left, or right, one square at a time. To avoid enemy attacks, players need to carefully time their movements, staying out of the enemies' paths and quickly moving to safe areas after placing bombs. Bomberman attacks by placing bombs on the ground, which explode after a short delay, destroying enemies and obstacles in their blast radius. The key to avoiding attacks and successfully using bombs is strategic movement and careful planning to ensure safe positioning while maximizing the impact of each bomb.
 ## Enemy Movement
+
 ## Room Objects
 ## Score 
 ## Power-Ups
