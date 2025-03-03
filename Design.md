@@ -1,4 +1,4 @@
-# Page Content
+##  Page Content
 * [Narrative Structure](https://github.com/veawenn/Proyecto-I/wiki/Design#narrative-structure)
 * [Analysis of each Level](https://github.com/veawenn/Proyecto-I/wiki/Design#analysis-of-each-level)
   > [Stage 1](https://github.com/veawenn/Proyecto-I/wiki/Design#stage-1)
