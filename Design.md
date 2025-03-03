@@ -1,4 +1,5 @@
 # Page Content
+* [Narrative Structure](https://github.com/veawenn/Proyecto-I/wiki/Design#narrative-structure)
 
 # Narrative Structure
 
