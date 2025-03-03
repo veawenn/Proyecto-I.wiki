@@ -14,7 +14,7 @@
 * [Mechanics](https://github.com/veawenn/Proyecto-I/wiki/Design#mechanics)
   > [Difficulty](https://github.com/veawenn/Proyecto-I/wiki/Design#difficulty)
 
-  > [Character Movement](https://github.com/veawenn/Proyecto-I/wiki/Design#player-movement)
+  > [Character Movement](https://github.com/veawenn/Proyecto-I/wiki/Design#character-movement)
 
   > [Enemy Movement](https://github.com/veawenn/Proyecto-I/wiki/Design#enemy-movement)
 
