@@ -38,18 +38,28 @@ The game's narrative is simple and action-driven, focusing on maze-solving, enem
 ## Stage 4
 
 # Gameplay
-The goal of the game is to clear each maze by defeating enemies with bombs. Bomberman’s primary weapon is bombs, which explode in four directions after a short delay. As the game progresses, Bomberman collects power-ups that increase his bomb strength, blast radius, speed, and the number of bombs he can place. Power-ups also include shields to protect from blasts and remote detonators for bomb control. The player must navigate the maze, avoid enemy attacks, and destroy blocks to reveal items and progress to the next level.
+The goal of every stage is to defeat all enemies, then find the exit door which is hidden beneath a random soft block. Bomberman begins with only one bomb and a blast radius of one tile; one power-up item is hidden in each stage, allowing Bomberman to gain better equipment as he progresses. New enemies are introduced along the way, each with unique patterns and traits that require individual strategies to defeat.
+
+You are given 200 seconds to complete each stage. If the timer reaches 0, all enemies on the stage will be removed and replaced with 10 Pontans.
+Completing a stage will award Bomberman with an extra life. Once all lives are lost, it's Game Over.
+
+After every five stages is a Bonus Level, wherein the goal is to destroy as many enemies as possible within the time limit. Bomberman is invincible and enemies will continuously spawn, encouraging reckless bomb usage.
+
+If you bomb a door or an item, 8 monsters will spawn from it (and the item will be destroyed - doors can shrug off explosives).
 ## Bonus Stages
-Bonus stages appear after certain levels, where the player can earn extra points and power-ups. These stages typically involve defeating a set number of enemies within a time limit. The goal is to clear the stage quickly without losing lives, collecting as many items as possible. Bonus stages add variety and reward the player with useful upgrades.
+Bonus stages appear after five stages, where the player can earn extra points and power-ups. These stages typically involve defeating a set number of enemies within a time limit. The goal is to clear the stage quickly without losing lives, collecting as many items as possible. Bonus stages add variety and reward the player with useful upgrades.
 
 # Mechanics
 ## Difficulty
 The difficulty increases progressively with each level. Early levels feature simple mazes and fewer enemies, allowing players to learn the controls and mechanics. As players advance, the mazes become more complex, with more obstacles and a higher number of enemies that are faster and smarter. The placement of destructible blocks also becomes trickier, and more power-ups are required to handle tougher enemies.
 ## Character Movement
-The player moves Bomberman by using the directional controls to navigate the grid-based maze, allowing movement up, down, left, or right, one square at a time. To avoid enemy attacks, players need to carefully time their movements, staying out of the enemies' paths and quickly moving to safe areas after placing bombs. Bomberman attacks by placing bombs on the ground, which explode after a short delay, destroying enemies and obstacles in their blast radius. The key to avoiding attacks and successfully using bombs is strategic movement and careful planning to ensure safe positioning while maximizing the impact of each bomb.
+The player moves Bomberman by using the directional controls to navigate the grid-based maze, allowing movement up, down, left, or right, one square at a time. To avoid enemy attacks, players need to carefully time their movements, staying out of the enemies paths and quickly moving to safe areas after placing bombs. Bomberman attacks by placing bombs on the ground, which explode after a short delay, destroying enemies and obstacles in their blast radius. The key to avoiding attacks and successfully using bombs is strategic movement and careful planning to ensure safe positioning while maximizing the impact of each bomb.
 ## Enemy Movement
 Enemies move randomly roaming within the maze. To avoid their attacks, players must anticipate their movements and carefully navigate the maze to stay out of their way. Enemies can harm Bomberman by touching him, so it’s crucial to time movements to avoid collisions. To defeat enemies, Bomberman uses bombs, strategically placing them in the enemies' paths or near their locations to trigger explosions that destroy them.
 ## Room Objects
+The maze is filled with various room objects that affect gameplay. Destructible blocks can be blown up by bombs, often revealing power-ups. Indestructible blocks serve as obstacles, requiring the player to maneuver around them strategically.
+
+Power-ups are scattered throughout the levels, helping Bomberman survive and progress. A door appears randomly while destroying blocks allowing the player to advance to the next stage. 
 
 ## Score 
 ## Power-Ups
