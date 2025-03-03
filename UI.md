@@ -4,6 +4,9 @@
 * [Sprite sheet of all the UI elements](https://github.com/veawenn/Proyecto-I/wiki/UI#Sprite-sheet-of-all-the-UI-elements)
 
 # Workflow of menus
+
 Bomberman is a game that doesn't have menus in general. It has a menu at the beginning to select start playing or continue, a counter that tracks your best score, and a menu at the end letting you know that you have finished the game. Between every stage (level), a black screen showing the stage you have just passed, and after a couple seconds it goes back to the next level. In the NES version, the original, nothing happens if you beat your previous best score, and when you arrive to the 50 stage, a black screen with the text "Congratulations, you have succeeded in helping bomberman to become a human being. Maybe you can recognize him in another Hudson soft game. Goodbye." appears. 
 
 # HUD Analysis
+Bomberman is a game with a few in-game UI. At the right top corner we have a text that shows you the stage you are at. At the top lefft corner we have a countdown and if the countdown runs to 0 you lose, and finally at the top in the center you have a counter that shows you the score you have at the moment.
+When you kill enemies or get some powerup you gain more points and a little number apears to indicate that you just gained points.  
