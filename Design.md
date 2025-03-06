@@ -67,6 +67,20 @@ In Bomberman (NES), each enemy type has a different point value, ranging from 10
 The game tracks your high score but does not grant extra lives based on points. To maximize the score, players should defeat every enemy, collect power-ups, and finish levels quickly for the best time bonus.
 
 ## Power-Ups
+How Power-Ups Work
+Power-ups are hidden behind soft blocks and must be uncovered by explosions. Once collected, their effects last for the entire game (unless Bomberman loses a life). If you do lose a life, all power-ups reset and Bomberman starts from scratch.
+
+The Power-ups and their effects
+
+ - Bomb Power-up - Increases the number of bombs Bomberman can place at once.
+ - Flame Power-up – Expands the explosion radius, making it easier to destroy blocks and enemies.
+ - Speed Power-up – Boosts Bomberman’s movement speed for quicker navigation.
+ - Wall Pass – Allows Bomberman to walk through soft blocks, providing better escape routes.
+ - Bomb Pass – Lets Bomberman walk over bombs instead of being blocked by them.
+ - Flame Pass – Grants immunity to bomb explosions, though enemies can still harm him.
+ - Detonator – Gives Bomberman control over when his bombs explode, allowing for precise timing.
+ - Mystery Power-up – A random upgrade that can grant any of the above abilities.
+
 
 
 # Controls
