@@ -12,17 +12,14 @@ Bomberman is an action maze game developed and published by [Huson Soft](https:/
 # Team Members
 Andrea Velez
 
-- placeholder
 - [veawenn](https://github.com/veawenn)
 
 Daniel Castillero
 
-- placeholder
 - [DaniCasti42](https://github.com/DaniCasti42)
 
 Pol Cuenca
 
-- placeholder
 - [Lexpanpo](https://github.com/Lexpanpo)
 
 ## Index
