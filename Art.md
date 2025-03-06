@@ -4,7 +4,7 @@
   - [Cover](https://github.com/veawenn/Proyecto-I/wiki/Art#cover)
   - [Game Manual](https://github.com/veawenn/Proyecto-I/wiki/Art#game-manual)
 * [Sprites](https://github.com/veawenn/Proyecto-I/wiki/Art#sprites)
-* [Level Art](https://github.com/veawenn/Proyecto-I/wiki/Art/_edit#level-art)
+* [Level Art](https://github.com/veawenn/Proyecto-I/wiki/Art#level-art)
 
 # Mood Analysis
 
