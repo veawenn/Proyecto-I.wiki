@@ -2,26 +2,17 @@
 * [Narrative Structure](https://github.com/veawenn/Proyecto-I/wiki/Design#narrative-structure)
 * [Analysis of each Level](https://github.com/veawenn/Proyecto-I/wiki/Design#analysis-of-each-level)
   - [Stage 1](https://github.com/veawenn/Proyecto-I/wiki/Design#stage-1)
-
   - [Stage 2](https://github.com/veawenn/Proyecto-I/wiki/Design#stage-2)
-
   - [Stage 3](https://github.com/veawenn/Proyecto-I/wiki/Design#stage-3)
-
   - [Stage 4](https://github.com/veawenn/Proyecto-I/wiki/Design#stage-4)
-
 * [Gameplay](https://github.com/veawenn/Proyecto-I/wiki/Design#gameplay)
   - [Bonus Stages](https://github.com/veawenn/Proyecto-I/wiki/Design#bonus-stages)
 * [Mechanics](https://github.com/veawenn/Proyecto-I/wiki/Design#mechanics)
   - [Difficulty](https://github.com/veawenn/Proyecto-I/wiki/Design#difficulty)
-
   - [Character Movement](https://github.com/veawenn/Proyecto-I/wiki/Design#character-movement)
-
   - [Enemy Movement](https://github.com/veawenn/Proyecto-I/wiki/Design#enemy-movement)
-
   - [Room Objects](https://github.com/veawenn/Proyecto-I/wiki/Design#room-objects)
-
   - [Score](https://github.com/veawenn/Proyecto-I/wiki/Design#score)
-
   - [Power-Ups](https://github.com/veawenn/Proyecto-I/wiki/Design#power-ups)
 * [Controls](https://github.com/veawenn/Proyecto-I/wiki/Design#controls)
  
