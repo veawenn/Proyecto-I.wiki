@@ -59,13 +59,13 @@ The game tracks your high score but does not grant extra lives based on points. 
 | Enemy | Enemy Name | Score |
 | ----------- | ----------- | ----------- |
 | ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | 100 |
-| | Onil | 200 |
-| | Dahl | 400 |
-| | Minvo | 800 |
-| | Doria | 1000 |
-| | Ovape | 2000 |
-| | Pass | 4000 |
-| | Pontan | 8000 |
+| ![image](https://github.com/user-attachments/assets/c3136e21-5c7e-4ab6-9b8e-d845d134027e) | Onil | 200 |
+| ![image](https://github.com/user-attachments/assets/99d96953-93fb-4b6e-a085-33ea63bd6e72) | Dahl | 400 |
+| ![image](https://github.com/user-attachments/assets/92b65c9b-58a2-48c1-8f4d-ce57910506f4) | Minvo | 800 |
+| ![image](https://github.com/user-attachments/assets/a68443ba-043f-4077-9ad9-1384e1407837) | Doria | 1000 |
+| ![image](https://github.com/user-attachments/assets/1c06ef08-803c-4cfa-b7ec-776567d3e9c7) | Ovape | 2000 |
+| ![image](https://github.com/user-attachments/assets/df21c2b6-51fe-4fcf-9900-bef502d702df) | Pass | 4000 |
+| ![image](https://github.com/user-attachments/assets/b4b49b2e-612a-4e37-88b8-2fc67c5679a1) | Pontan | 8000 |
 
 ## Power-Ups
 How Power-Ups Work
