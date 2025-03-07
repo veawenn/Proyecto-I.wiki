@@ -5,7 +5,7 @@
 
 # Workflow of menus
 
-Bomberman is a game that doesn't have a lot of menus in general. It has a main menu at the beginning to select start playing or continue, a counter that tracks your best score, and a menu at the end letting you know that you have finished the game. 
+Bomberman is a game that doesn't have a lot of menus in general. It has a main menu at the beginning to select start playing or continue, a counter that tracks your best score, and a menu at the end letting you know that you have finished the game. Depending on wich version you are playing at the ending screen will be one or another. 
 
 ![image](https://github.com/user-attachments/assets/8e6c84bf-7683-4bea-b05b-7d8da0589e36)
 
