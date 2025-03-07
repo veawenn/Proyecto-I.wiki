@@ -60,7 +60,7 @@ The game tracks your high score but does not grant extra lives based on points. 
 | ----------- | ----------- | ----------- |
 | ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | 100 |
 | ![image](https://github.com/user-attachments/assets/c3136e21-5c7e-4ab6-9b8e-d845d134027e) | Onil | 200 |
-| ![image](https://github.com/user-attachments/assets/99d96953-93fb-4b6e-a085-33ea63bd6e72) | Dahl | 400 |
+| ![image](https://github.com/user-attachments/assets/65447014-35c6-4a22-8e4c-8f5c10a3aafc) | Dahl | 400 |
 | ![image](https://github.com/user-attachments/assets/92b65c9b-58a2-48c1-8f4d-ce57910506f4) | Minvo | 800 |
 | ![image](https://github.com/user-attachments/assets/a68443ba-043f-4077-9ad9-1384e1407837) | Doria | 1000 |
 | ![image](https://github.com/user-attachments/assets/1c06ef08-803c-4cfa-b7ec-776567d3e9c7) | Ovape | 2000 |
