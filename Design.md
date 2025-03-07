@@ -73,16 +73,16 @@ Power-ups are hidden behind soft blocks and must be uncovered by explosions. Onc
 
 The Power-ups and their effects
 
-| Sprite | Power | Description |
+| Icon | Power | Description |
 | ----------- | ----------- | ----------- |
-| | Bomb Power-up | Increases the number of bombs Bomberman can place at once. |
-| | Flame Power-up | Expands the explosion radius, making it easier to destroy blocks and enemies. |
-| | Speed Power-up | Boosts Bomberman’s movement speed for quicker navigation. |
-| | Wall Pass | Allows Bomberman to walk through soft blocks, providing better escape routes. |
-| | Bomb Pass | Lets Bomberman walk over bombs instead of being blocked by them. |
-| | Flame Pass| Grants immunity to bomb explosions, though enemies can still harm him. |
-| | Detonator |  Gives Bomberman control over when his bombs explode, allowing for precise timing.|
-| | Mystery Power-up | A random upgrade that can grant any of the above abilities. |
+|![](https://static.wikia.nocookie.net/bomberman/images/f/f0/FAMICOM_Item1.png/revision/latest?cb=20220515131218)| Bomb Power-up | Increases the number of bombs Bomberman can place at once. |
+|![](https://static.wikia.nocookie.net/bomberman/images/3/3f/FAMICOM_Item2.png/revision/latest?cb=20220515140000)| Flame Power-up | Expands the explosion radius, making it easier to destroy blocks and enemies. |
+|![](https://static.wikia.nocookie.net/bomberman/images/6/63/FAMICOM_Item3.png/revision/latest?cb=20220515140015)| Speed Power-up | Boosts Bomberman’s movement speed for quicker navigation. |
+|![](https://static.wikia.nocookie.net/bomberman/images/b/ba/FAMICOM_Item5.png/revision/latest?cb=20220518105712)| Wall Pass | Allows Bomberman to walk through soft blocks, providing better escape routes. |
+|![](https://static.wikia.nocookie.net/bomberman/images/1/19/FAMICOM_Item6.png/revision/latest?cb=20220518105726)| Bomb Pass | Lets Bomberman walk over bombs instead of being blocked by them. |
+|![](https://static.wikia.nocookie.net/bomberman/images/3/3d/FAMICOM_Item7.png/revision/latest?cb=20220518105740)| Flame Pass| Grants immunity to bomb explosions, though enemies can still harm him. |
+|![](https://static.wikia.nocookie.net/bomberman/images/7/75/FAMICOM_Item8.png/revision/latest?cb=20220518105750)| Invincible | Allows Bomberman to be immune to bomb blasts and enemies for 30 seconds. |
+|![](https://static.wikia.nocookie.net/bomberman/images/0/09/FAMICOM_Item4.png/revision/latest?cb=20220518020254)| Remote Control | Bombs can now be manually detonated with the B Button.|
 
 # Controls
 
