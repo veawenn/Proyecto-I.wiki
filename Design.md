@@ -63,7 +63,7 @@ The game tracks your high score but does not grant extra lives based on points. 
 | ![image](https://github.com/user-attachments/assets/65447014-35c6-4a22-8e4c-8f5c10a3aafc) | Dahl | 400 |
 | ![image](https://github.com/user-attachments/assets/92b65c9b-58a2-48c1-8f4d-ce57910506f4) | Minvo | 800 |
 | ![image](https://github.com/user-attachments/assets/a68443ba-043f-4077-9ad9-1384e1407837) | Doria | 1000 |
-| ![image](https://github.com/user-attachments/assets/1c06ef08-803c-4cfa-b7ec-776567d3e9c7) | Ovape | 2000 |
+| ![image](https://github.com/user-attachments/assets/f179f1a7-e0a6-44d8-ad47-51087de33758) | Ovape | 2000 |
 | ![image](https://github.com/user-attachments/assets/df21c2b6-51fe-4fcf-9900-bef502d702df) | Pass | 4000 |
 | ![image](https://github.com/user-attachments/assets/b4b49b2e-612a-4e37-88b8-2fc67c5679a1) | Pontan | 8000 |
 
