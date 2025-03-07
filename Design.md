@@ -24,6 +24,16 @@ The game's narrative is simple and action-driven, focusing on maze-solving, enem
 
 # Analysis of each Level
 ## Stage 1
+
+#Items
+| Enemy | Enemy Name | Score |
+| ----------- | ----------- | ----------- |
+| ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | 100 |
+#Enemies
+| Enemy | Enemy Name | Score |
+| ----------- | ----------- | ----------- |
+| ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | 100 |
+
 ## Stage 2
 ## Stage 3
 ## Stage 4
