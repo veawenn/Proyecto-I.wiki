@@ -56,7 +56,7 @@ Power-ups are scattered throughout the levels, helping Bomberman survive and pro
 In Bomberman (NES), each enemy type has a different point value, ranging from 100 points to 8,000 points. Destroying soft blocks does not grant points, but collecting power-ups gives 5,000 points each. Clearing all enemies before entering the exit door rewards 10,000 points, and a time bonus is awarded based on how quickly the level is completed. However, if the exit is uncovered before all enemies are defeated, no points are given for it. 
 
 The game tracks your high score but does not grant extra lives based on points. To maximize the score, players should defeat every enemy, collect power-ups, and finish levels quickly for the best time bonus.
-| Enemy | Score |
+| Enemy Name | Score |
 | ----------- | ----------- |
 | Ballom | 100 |
 | Onil | 200 |
