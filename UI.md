@@ -22,4 +22,8 @@ Bomberman is a game with a few in-game UI. At the right top corner you have the 
 When you kill enemies or get some powerup you gain more points and a little number apears to indicate that you just gained points. 
 
 # Sprite sheet of all the UI elements 
-Bomberman is a pretty simple game with a pretty simple design. The main sprite 
+Bomberman is a pretty simple game with a pretty simple design. The main sprite
+
+![image](https://github.com/user-attachments/assets/8e6c84bf-7683-4bea-b05b-7d8da0589e36) 
+
+*Main menu with UI typography*
