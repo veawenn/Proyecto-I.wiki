@@ -28,6 +28,7 @@ At the top left corner we have a countdown and if the countdown runs to 0 you lo
 When you kill enemies or get some powerup you gain more points and a little number apears to indicate that you just gained points. 
 
 ![image](https://github.com/user-attachments/assets/d2734a88-473e-4dee-adaa-4383be264d9d)
+<img src="https://github.com/user-attachments/assets/d2734a88-473e-4dee-adaa-4383be264d9d" width="300"/>
 *In game image whit all the HUD information*
 
 # Sprite sheet of all the UI elements 
