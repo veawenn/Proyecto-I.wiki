@@ -11,8 +11,8 @@ Bomberman is a game that doesn't have a lot of menus in general. It has a main m
 
 *Bomberman main menu*
 
-![image](https://github.com/user-attachments/assets/0c3024b2-9d82-483d-bc74-86fe76ab8212)
 <img src="https://github.com/user-attachments/assets/0c3024b2-9d82-483d-bc74-86fe76ab8212" width="300"/>
+
 *Japanese ending (original)*
 
 Between every stage (level), a black screen showing the stage you have just passed, and after a couple seconds it goes back to the next level. In the NES version, the original, nothing happens if you beat your previous best score, and when you arrive to the 50 stage, a black screen with the text "Congratulations, you have succeeded in helping bomberman to become a human being. Maybe you can recognize him in another Hudson soft game. Goodbye." appears. There is one last screen that appears when you lose showing a text that says "Game Over" 
