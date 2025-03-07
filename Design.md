@@ -36,6 +36,15 @@ The game's narrative is simple and action-driven, focusing on maze-solving, enem
 | ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | 100 |
 
 ## Stage 2
+
+# Items
+
+# Enemies
+| Enemy | Enemy Name | Score |
+| ----------- | ----------- | ----------- |
+| ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | 100 |
+| ![image](https://github.com/user-attachments/assets/c3136e21-5c7e-4ab6-9b8e-d845d134027e) | Onil | 200 |
+
 ## Stage 3
 ## Stage 4
 
