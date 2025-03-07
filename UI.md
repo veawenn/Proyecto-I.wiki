@@ -21,7 +21,7 @@ Between every stage (level), a black screen showing the stage you have just pass
 Bomberman is a game with a few in-game UI. At the right top corner you have the lives you have left, if you pass a level you gain one more life and so on. At the top left corner we have a countdown and if the countdown runs to 0 you lose, and finally at the top center you have a counter that shows you the score you have at the moment.
 When you kill enemies or get some powerup you gain more points and a little number apears to indicate that you just gained points. 
 
-![image](https://github.com/user-attachments/assets/4efa6f4b-1000-2000-5000-e92c9a60562c)
+![image](https://github.com/user-attachments/assets/d2734a88-473e-4dee-adaa-4383be264d9d)
 *In game image whit all the HUD information*
 
 # Sprite sheet of all the UI elements 
