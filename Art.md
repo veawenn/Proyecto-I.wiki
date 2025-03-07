@@ -39,4 +39,13 @@ Here we can see the  game manual for the English version.
 
 # Sprites
 
+We divided the sprites in different images for us to be easier working with them.
+
+* [Click Here](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Sprites/General%20Sprites/Player_Sprites.png) to see the **Player** sprites.
+* [Click Here](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Sprites/General%20Sprites/Bomb_Sprites.png) to see the **Bomb** sprites.
+* [Click Here](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Sprites/General%20Sprites/Explosion_Sprites.png) to see the **Explosion** sprites.
+* [Click Here](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Sprites/General%20Sprites/Boosters_Sprites.png) to see the **Boosters** sprites.
+* [Click Here](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Sprites/General%20Sprites/Enemies_Sprites.png) to see the **Enemies** sprites.
+* [Click Here](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Sprites/General%20Sprites/Walls_Sprites.png) to see the **Walls** sprites.
+
 # Level Art
