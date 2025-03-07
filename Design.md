@@ -57,15 +57,15 @@ In Bomberman (NES), each enemy type has a different point value, ranging from 10
 
 The game tracks your high score but does not grant extra lives based on points. To maximize the score, players should defeat every enemy, collect power-ups, and finish levels quickly for the best time bonus.
 | Enemy | Enemy Name | Score |
-| ----------- | ----------- |
-| Ballom | 100 |
-| Onil | 200 |
-| Dahl | 400 |
-| Minvo | 800 |
-| Doria | 1000 |
-| Ovape | 2000 |
-| Pass | 4000 |
-| Pontan | 8000 |
+| ----------- | ----------- | ----------- |
+| ![image](https://github.com/user-attachments/assets/f2aac73f-6daf-44b6-b4dc-b25efac9aed3) | Ballom | 100 |
+| | Onil | 200 |
+| | Dahl | 400 |
+| | Minvo | 800 |
+| | Doria | 1000 |
+| | Ovape | 2000 |
+| | Pass | 4000 |
+| | Pontan | 8000 |
 
 ## Power-Ups
 How Power-Ups Work
