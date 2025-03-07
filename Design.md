@@ -85,7 +85,7 @@ The Power-ups and their effects
 |![](https://static.wikia.nocookie.net/bomberman/images/0/09/FAMICOM_Item4.png/revision/latest?cb=20220518020254)| Remote Control | Bombs can now be manually detonated with the B Button.|
 
 # Controls
-The game has 4 control inputs, those are:
+The game has 5 control inputs, those are:
 - D-Pad: Move Bomberman.
 - A Button: Lays down a Bomb.
 - B Button: Detonate Remote Bomb.
