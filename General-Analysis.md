@@ -6,7 +6,7 @@
 # Genre 
 Bomberman is a puzzle, maze and strategy game. Puzzle games focus on solving challenges that require logic, pattern recognition, and problem-solving, often through manipulating objects or understanding rules. Maze games, a subset of puzzles, involve navigating through labyrinths to reach a goal, often featuring obstacles or enemies, and strategy games emphasize long-term planning, resource management, and tactical decision-making where players control units or territories. These genres sometimes blend and combine puzzle-solving, navigation, and strategic thinking.
 
-![](https://spaces.filmstories.co.uk/uploads/2023/05/hudson-soft-main-3.jpg)
+<img src="https://spaces.filmstories.co.uk/uploads/2023/05/hudson-soft-main-3.jpg" width="300"/>
 
 # Similar Games
 * [Pengo (1982)](https://sega.fandom.com/wiki/Pengo_(game)) is an arcade puzzle-action game developed by Sega, where players control a penguin named Pengo, navigating a maze of ice blocks to crush enemies called Sno-Bees. The main gameplay involves pushing ice blocks into enemies or trapping them to eliminate them while avoiding getting caught. The game features power-ups, such as diamonds that freeze the Sno-Bees temporarily, and each level becomes progressively harder with faster enemies.
