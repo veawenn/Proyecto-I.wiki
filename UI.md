@@ -21,6 +21,7 @@ Between every stage (level), a black screen showing the stage you have just pass
 Bomberman is a game with a few in-game UI. At the right top corner you have the lives you have left, if you pass a level you gain one more life and so on. If you ran out of lives you also loose and a "Gameover" screen appears. 
 
 ![image](https://github.com/user-attachments/assets/170dd3e4-71dd-410b-9eb2-6a43730fe5ad) 
+<img src="https://github.com/user-attachments/assets/170dd3e4-71dd-410b-9eb2-6a43730fe5ad" width="300"/>
 
 *Gameover screen* 
 
