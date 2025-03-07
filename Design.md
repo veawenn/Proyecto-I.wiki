@@ -73,16 +73,16 @@ Power-ups are hidden behind soft blocks and must be uncovered by explosions. Onc
 
 The Power-ups and their effects
 
- - Bomb Power-up - Increases the number of bombs Bomberman can place at once.
- - Flame Power-up – Expands the explosion radius, making it easier to destroy blocks and enemies.
- - Speed Power-up – Boosts Bomberman’s movement speed for quicker navigation.
- - Wall Pass – Allows Bomberman to walk through soft blocks, providing better escape routes.
- - Bomb Pass – Lets Bomberman walk over bombs instead of being blocked by them.
- - Flame Pass – Grants immunity to bomb explosions, though enemies can still harm him.
- - Detonator – Gives Bomberman control over when his bombs explode, allowing for precise timing.
- - Mystery Power-up – A random upgrade that can grant any of the above abilities.
-
-
+| Sprite | Power | Description |
+| ----------- | ----------- | ----------- |
+| | Bomb Power-up | Increases the number of bombs Bomberman can place at once. |
+| | Flame Power-up | Expands the explosion radius, making it easier to destroy blocks and enemies. |
+| | Speed Power-up | Boosts Bomberman’s movement speed for quicker navigation. |
+| | Wall Pass | Allows Bomberman to walk through soft blocks, providing better escape routes. |
+| | Bomb Pass | Lets Bomberman walk over bombs instead of being blocked by them. |
+| | Flame Pass| Grants immunity to bomb explosions, though enemies can still harm him. |
+| | Detonator |  Gives Bomberman control over when his bombs explode, allowing for precise timing.|
+| | Mystery Power-up | A random upgrade that can grant any of the above abilities. |
 
 # Controls
 
