@@ -48,7 +48,7 @@ In the third stage of Bomberman enemies become faster and more unpredictable, ma
 | ----------- | ----------- | ----------- |
 | ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | Balloms resemble balloons, hence their name. They are originally limbless with a string connecting to the bottom. They have beady eyes and a smile. It takes 1 hit to defeat. |
 | ![image](https://github.com/user-attachments/assets/c3136e21-5c7e-4ab6-9b8e-d845d134027e) | Onil | Onil moves quickly and randomly. It will pursue Bomberman when he is nearby. It is not likely to get stuck in walls and can be incredibly troublesome. It is the second enemy to be encountered. It takes 1 hit to defeat. |
-| x|x|x|
+|![](https://static.wikia.nocookie.net/bomberman/images/1/19/B1_NES_-_Dahl.png/revision/latest?cb=20220714220444)| Dahl |Dahls move at a slightly fast speed, equal to the the speed of Onil, with a bouncy animation. They are not smart and seem at times to be even less intelligent than other enemies as they won't try to chase Bomberman, preferring to move from the left to right, sometimes switching to up and down. They commonly get stuck in walls.It takes 1 hit to defeat.|
 
 ## Stage 4
 
