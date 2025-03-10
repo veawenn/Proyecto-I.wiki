@@ -24,16 +24,12 @@ The game's narrative is simple and action-driven, focusing on maze-solving, enem
 
 # Analysis of each Level
 ## Stage 1
-
-###  Items
-| Item | Item name | Upgrade |
-| ----------- | ----------- | ----------- |
-| ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | 100 |
+The first stage of Bomberman introduces players to the basic mechanics of the game. The stage is a simple maze-like grid filled with destructible blocks. The only enemy in the level is relatively slow and easy to defeat, making it a good starting point for beginners.
 
 ###  Enemies
-| Enemy | Enemy Name | Score |
+| Enemy | Name | Description |
 | ----------- | ----------- | ----------- |
-| ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | 100 |
+| ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | Balloms resemble balloons, hence their name. They are originally limbless with a string connecting to the bottom. They have beady eyes and a smile. It takes 1 hit to defeat. |
 
 ## Stage 2
 
