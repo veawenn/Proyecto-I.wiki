@@ -49,3 +49,7 @@ We divided the sprites in different images for us to be easier working with them
 * [Click Here](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Sprites/General%20Sprites/Walls_Sprites.png) to see the **Walls** sprites.
 
 # Level Art
+
+The art of the game is the seme for every level, with the walls being the only thing generating randomly every time the level starts.
+
+* [Click Here](https://github.com/veawenn/Proyecto-I/blob/main/Bomberman%20Sprites/General%20Sprites/Playfield_Sprite.png) to see the **Playfield** sprite.
