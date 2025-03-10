@@ -32,16 +32,24 @@ The first stage of Bomberman introduces players to the basic mechanics of the ga
 | ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | Balloms resemble balloons, hence their name. They are originally limbless with a string connecting to the bottom. They have beady eyes and a smile. It takes 1 hit to defeat. |
 
 ## Stage 2
-
-###  Items
+The second stage of Bomberman introduces a slight increase in difficulty with more aggressive enemies. The layout of the stage doesn't change, but the addition of a new enemy type and a larger number of them requires quicker thinking and more strategic bomb placement. Players must continue to destroy blocks to find power-ups while avoiding enemy attacks and ensuring they don’t get caught in their own explosions.
 
 ###  Enemies
-| Enemy | Enemy Name | Score |
+| Enemy | Name | Description |
 | ----------- | ----------- | ----------- |
-| ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | 100 |
-| ![image](https://github.com/user-attachments/assets/c3136e21-5c7e-4ab6-9b8e-d845d134027e) | Onil | 200 |
+| ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | Balloms resemble balloons, hence their name. They are originally limbless with a string connecting to the bottom. They have beady eyes and a smile. It takes 1 hit to defeat. |
+| ![image](https://github.com/user-attachments/assets/c3136e21-5c7e-4ab6-9b8e-d845d134027e) | Onil | Onil moves quickly and randomly. It will pursue Bomberman when he is nearby. It is not likely to get stuck in walls and can be incredibly troublesome. It is the second enemy to be encountered. It takes 1 hit to defeat. |
 
 ## Stage 3
+
+In the third stage of Bomberman enemies become faster and more unpredictable, making it harder to avoid them. The stage tests the player’s ability to handle both the maze's layout and the increase of enemies and its danger.
+
+| Enemy | Name | Description |
+| ----------- | ----------- | ----------- |
+| ![image](https://github.com/user-attachments/assets/e44fca20-d754-4ea7-a90d-8696c22b5d85) | Ballom | Balloms resemble balloons, hence their name. They are originally limbless with a string connecting to the bottom. They have beady eyes and a smile. It takes 1 hit to defeat. |
+| ![image](https://github.com/user-attachments/assets/c3136e21-5c7e-4ab6-9b8e-d845d134027e) | Onil | Onil moves quickly and randomly. It will pursue Bomberman when he is nearby. It is not likely to get stuck in walls and can be incredibly troublesome. It is the second enemy to be encountered. It takes 1 hit to defeat. |
+| x|x|x|
+
 ## Stage 4
 
 # Gameplay
