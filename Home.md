@@ -1,5 +1,5 @@
 # Project 1: Bomberman
-![BombermanCover](https://github.com/Lexpanpo/Proyecto1_Bomberman/blob/main/Wiki%20Files/Images/BombermanCover.jpg)
+![BombermanCover](https://github.com/veawenn/Proyecto-I/blob/main/Wiki%20Files/Images/BombermanCover.jpg)
 
 *Bomberman Cover*
 
@@ -7,7 +7,7 @@
 
 Bomberman is an action maze game developed and published by [Huson Soft](https://en.wikipedia.org/wiki/Hudson_Soft) in 1983 the PC-88 and MSX. The player controls a man (a robot in the NES version) trapped in an underground labyrinth, placing bombs to destroy obstacles and enemies while searching for the exit in each level. Its simple yet addictive mechanics laid the foundation for the iconic series that would later expand to consoles like the NES and Super Nintendo.
 
-![](https://github.com/Lexpanpo/Proyecto1_Bomberman/blob/main/Wiki%20Files/Images/Start-screen-and-first-stage.png)
+![](https://github.com/veawenn/Proyecto-I/blob/main/Wiki%20Files/Images/Start-screen-and-first-stage.png)
 
 # Team Members
 Andrea Velez
